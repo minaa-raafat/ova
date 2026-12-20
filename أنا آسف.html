@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أنا آسف</title>
+<meta name="claude:search" content="صفحة اعتذار رومانسية: رسالة صغيرة ثم بوكيه ورد ملون بيكبر ويتفتح، وكارت مكتوب عليه أنا آسف، وزرار سامحتك وزرار لسه زعلانة بيهرب. ألوان وردية هادية وموسيقى ناعمة.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--a:#fff0f3;--b:#ffc2d4;--ink:#7a1f3d;--card:#fffffff0;--pk:#ff5c8a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--a:#3a1030;--b:#7a2250;--ink:#ffe3ec;--card:#4a1a3ee8}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{font-family:'Cairo',system-ui,sans-serif;color:var(--ink);background:linear-gradient(170deg,var(--a),var(--b));overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+section{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:14px;transition:opacity .6s}
+#intro p{font-family:'Lalezar','Cairo',sans-serif;font-size:clamp(1.8rem,8vw,2.8rem);margin:0;line-height:1.3}
+#intro small{font-size:1.05rem;font-weight:600;opacity:.8}
+button{font:800 1.1rem 'Cairo',sans-serif;border:0;border-radius:99px;padding:12px 26px;background:var(--pk);color:#fff;box-shadow:0 5px 0 #b02a58;cursor:pointer;touch-action:manipulation}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #b02a58}
+button:focus-visible{outline:4px solid #ffc83d;outline-offset:3px}
+button.alt{background:#fff;color:var(--pk);box-shadow:0 5px 0 #0002}
+#intro button{animation:beat 1.3s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.08)}}
+#main{opacity:0;pointer-events:none;gap:4px}
+.on{opacity:1!important;pointer-events:auto!important}
+.hide{opacity:0;pointer-events:none}
+svg#bq{width:min(78vw,300px);max-height:42vh;overflow:visible}
+.stem{fill:none;stroke:#3f9b5c;stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.go .stem{animation:grow .9s ease-out forwards}
+@keyframes grow{to{stroke-dashoffset:0}}
+.fl,.lf{transform-box:fill-box;transform-origin:50% 50%;transform:scale(0)}
+.go .fl{animation:bloom .7s cubic-bezier(.3,1.7,.5,1) forwards}
+.go .lf{animation:bloom .5s ease-out forwards}
+@keyframes bloom{to{transform:scale(1)}}
+.go .fl.s{animation:bloom .7s cubic-bezier(.3,1.7,.5,1) forwards,sway 3s ease-in-out 2s infinite alternate}
+@keyframes sway{to{transform:scale(1) rotate(5deg)}}
+.wrap{opacity:0}.go .wrap{animation:fade .6s 1.5s forwards}
+@keyframes fade{to{opacity:1}}
+.card{background:var(--card);border-radius:22px;padding:16px 20px;max-width:340px;box-shadow:0 10px 30px #7a1f3d30;opacity:0;transform:translateY(20px) scale(.95);transition:all .7s 2.4s cubic-bezier(.3,1.4,.5,1)}
+.go ~ .card{opacity:1;transform:none}
+.card h2{font-family:'Lalezar','Cairo',sans-serif;font-weight:400;font-size:clamp(1.9rem,9vw,2.6rem);margin:0 0 4px;color:var(--pk)}
+.card p{margin:0;font-weight:600;line-height:1.7;font-size:1.02rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;opacity:0;transition:opacity .6s 3.4s;min-height:60px;align-items:center}
+.go ~ .btns{opacity:1}
+#no{transition:transform .25s}
+#music{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);left:12px;z-index:5;width:48px;height:48px;padding:0;font-size:22px;background:#fff;box-shadow:0 3px 0 #0002}
+#done{opacity:0;pointer-events:none;background:#fff8;backdrop-filter:blur(4px)}
+#done h2{font-family:'Lalezar','Cairo',sans-serif;font-weight:400;font-size:clamp(2.2rem,10vw,3.4rem);margin:0;color:var(--pk)}
+#done p{margin:0;font-weight:800;font-size:1.15rem;max-width:320px;line-height:1.7}
+.pt{position:fixed;top:-30px;z-index:3;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(360deg)}}
+@media (prefers-color-scheme:dark){#done{background:#3a103088}}
+@media (prefers-reduced-motion:reduce){#intro button{animation:none}.go .fl,.go .lf{animation:none;transform:none}.go .stem{animation:none;stroke-dashoffset:0}.go .wrap{animation:none;opacity:1}.card,.btns{transition:none}.pt{display:none}}
+</style>
+</head>
+<body>
+<button id="music" class="alt" aria-label="تشغيل الموسيقى">🎵</button>
+
+<section id="intro">
+  <div style="font-size:64px" aria-hidden="true">🥺</div>
+  <p><span class="nm" dir="ltr">Ova</span>…<br>في حاجة عايز أقولهالك</p>
+  <small>اضغطي هنا</small>
+  <button id="open">افتحي 💌</button>
+</section>
+
+<section id="main">
+  <svg id="bq" viewBox="0 0 320 390" aria-label="بوكيه ورد"></svg>
+  <div class="card">
+    <h2>أنا آسف 💐</h2>
+    <p><span class="nm" dir="ltr">Ova</span>، زعلتك ومكنش ده اللي عايزه أبدًا. غلطت، وعارف إني غلطت، وبجد مش عايز نكمل زعلانين. سامحيني؟</p>
+  </div>
+  <div class="btns">
+    <button id="yes">سامحتك 💗</button>
+    <button id="no" class="alt">لسه زعلانة</button>
+  </div>
+</section>
+
+<section id="done">
+  <div style="font-size:70px" aria-hidden="true">🥹💗</div>
+  <h2>شكرًا يا <span class="nm" dir="ltr">Ova</span></h2>
+  <p>وعد مني هحاول أبقى أحسن كل يوم، وهفضل أحبك دايمًا.</p>
+</section>
+
+<script>
+(function(){
+var NAME='Ova';
+document.querySelectorAll('.nm').forEach(function(e){e.textContent=NAME});
+var $=function(i){return document.getElementById(i)},
+reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,
+bq=$('bq'),NS='http://www.w3.org/2000/svg';
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||bq).appendChild(e);return e}
+/* bouquet */
+var base=[160,300],
+F=[[160,60,30,'#ff5c8a'],[98,100,27,'#ffb3c7'],[222,100,27,'#ffd23f'],[56,160,24,'#ff8fb1'],[264,160,24,'#c9a7ff'],[128,150,23,'#ffffff'],[192,148,23,'#ff7a5c']];
+F.forEach(function(f,i){
+ var d=.15+i*.18,mx=(base[0]+f[0])/2+(f[0]<160?-12:12),my=(base[1]+f[1])/2;
+ el('path',{class:'stem',pathLength:1,d:'M'+base+' Q'+mx+' '+my+' '+f[0]+' '+f[1],style:'animation-delay:'+d+'s'});
+ if(i%2===0){var lx=(base[0]+f[0])/2,ly=my+25;el('ellipse',{class:'lf',cx:lx,cy:ly,rx:14,ry:6,fill:'#4fb872',transform:'rotate('+(f[0]<160?-35:35)+' '+lx+' '+ly+')',style:'animation-delay:'+(d+.5)+'s'})}
+});
+F.forEach(function(f,i){
+ var g=el('g',{class:'fl'+(i<3?' s':''),style:'animation-delay:'+(.9+i*.18)+'s'});
+ for(var k=0;k<8;k++)el('ellipse',{cx:f[0],cy:f[1]-f[2]*.62,rx:f[2]*.34,ry:f[2]*.5,fill:f[3],stroke:'#0000001a','stroke-width':1,transform:'rotate('+k*45+' '+f[0]+' '+f[1]+')'},g);
+ el('circle',{cx:f[0],cy:f[1],r:f[2]*.3,fill:f[3]==='#ffd23f'?'#ff8a1f':'#ffd23f'},g);
+});
+var w=el('g',{class:'wrap'});
+el('path',{d:'M92 250 L228 250 L182 380 L138 380Z',fill:'#fff3dc',stroke:'#ffb3c7','stroke-width':3},w);
+el('path',{d:'M110 250 L150 380 M160 250 L160 380 M210 250 L170 380',stroke:'#ffc2d4','stroke-width':3,fill:'none'},w);
+el('path',{d:'M160 262 L130 244 Q122 262 130 280Z M160 262 L190 244 Q198 262 190 280Z',fill:'#ff5c8a'},w);
+el('circle',{cx:160,cy:262,r:8,fill:'#e0356b'},w);
+/* petals */
+var em=['🌸','🌷','💗','🌹','✨'];
+function petals(n){for(var i=0;i<n;i++)(function(i){setTimeout(function(){var s=document.createElement('span');s.className='pt';
+s.textContent=em[Math.floor(Math.random()*em.length)];s.style.left=Math.random()*96+'%';s.style.fontSize=(16+Math.random()*20)+'px';
+s.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(s);setTimeout(function(){s.remove()},8500)},i*260)})(i)}
+/* music */
+/* music */
+var playing=false,mb=$('music'),audio=new Audio('song.mp3');audio.loop=true;
+function play(){audio.play();playing=true;mb.setAttribute('aria-label','إيقاف الموسيقى')}
+function stop(){audio.pause();playing=false;mb.setAttribute('aria-label','تشغيل الموسيقى')}
+mb.onclick=function(){playing?stop():play()};
+mb.onclick=function(){playing?stop():play()};
+/* flow */
+$('open').onclick=function(){$('intro').classList.add('hide');$('main').classList.add('on');
+setTimeout(function(){bq.classList.add('go')},300);petals(reduce?0:14);if(!playing)play()};
+var no=$('no'),dodges=0,ph=['لسه زعلانة','متأكدة؟ 🥺','فكري تاني 💐','آخر فرصة 😢'];
+function dodge(e){if(dodges>=4)return;e&&e.preventDefault();dodges++;
+var x=(Math.random()-.5)*Math.min(240,innerWidth-140),y=(Math.random()-.5)*160;
+no.style.transform='translate('+x+'px,'+y+'px)';
+if(dodges<4)no.textContent=ph[dodges];
+else{no.textContent='خلاص هسامحك 💗';no.style.transform='none'}}
+no.addEventListener('mouseenter',function(e){if(dodges<4)dodge(e)});
+no.addEventListener('touchstart',function(e){if(dodges<4)dodge(e)},{passive:false});
+no.onclick=function(){if(dodges<4)dodge();else forgive()};
+$('yes').onclick=forgive;
+function forgive(){$('main').classList.remove('on');$('done').classList.add('on');petals(reduce?0:45)}
+})();
+</script>
+</body>
+</html>
